@@ -413,7 +413,7 @@ html[lang="ar"] .threads-feature-copy .eyebrow{letter-spacing:0}
 <style>
 .threads-feature-inner{grid-template-columns:minmax(210px,.66fr) minmax(0,1.34fr);gap:clamp(25px,5vw,78px);background:radial-gradient(ellipse at 15% 50%,#b2875140 0%,transparent 67%),linear-gradient(125deg,#261d35f5,#101120f5);border-color:#d6b2669a;padding:clamp(24px,3.6vw,43px) clamp(25px,5vw,64px);box-shadow:0 16px 45px #0003}
 .threads-feature-art{display:flex;justify-content:center}
-.threads-feature-art img{width:min(100%,260px);aspect-ratio:9/16;height:auto;object-fit:contain;padding:0;box-shadow:0 15px 45px #0008;border-color:#d6b26690}
+.threads-feature-art img{width:min(100%,260px);aspect-ratio:2/3;height:auto;object-fit:contain;padding:0;box-shadow:0 15px 45px #0008;border-color:#d6b26690}
 .threads-feature-copy .threads-feature-text,.threads-feature-copy .threads-feature-slogan{text-align:start}
 .threads-feature-copy h2{font-size:clamp(42px,5.4vw,67px)}
 .threads-feature-copy .eyebrow{color:#efd399}
@@ -510,7 +510,7 @@ html[lang=ar] #letopis .nitem .ndate{letter-spacing:0}
   </div>
   </div>
 <section id="threads-feature" aria-labelledby="threads-feature-title"><div class="wrap"><div class="threads-feature-inner">
-<figure class="threads-feature-art"><img id="threads-poster" src="img/film-ru.jpg" width="720" height="1280" loading="eager" decoding="async" alt="Иллюстрация к легенде «Нити любви»" data-alt="threadsAlt"></figure>
+<figure class="threads-feature-art"><img id="threads-poster" src="img/threads-of-love-hands.webp" width="1024" height="1536" loading="eager" decoding="async" alt="Иллюстрация к легенде «Нити любви»" data-alt="threadsAlt"></figure>
 <div class="threads-feature-copy"><p class="eyebrow" data-i="threadsEyebrow">Передвижная выставка-эксперимент</p><p class="threads-feature-ar" lang="ar" dir="rtl">خيوط الحب</p><h2 id="threads-feature-title" data-i="threadsTitle">Нити любви</h2><p class="threads-feature-slogan" data-i="threadsSlogan">Одно слово. Две картины. Одна судьба.</p><p class="threads-feature-text" data-i="threadsQuestion">Две половинки, связанные незримой нитью судьбы, отправятся в разные рестораны Москвы. Смогут ли они найти путь друг к другу?</p><p class="threads-feature-date" data-i="threadsDate">Москва · 25 января — 14 февраля 2027</p><a class="btn" href="https://niti-lyubvi-preview.mn8jsyjp9g.chatgpt.site/" data-i="threadsJoin">Стать частью эксперимента</a></div>
 </div></div></section>
 <section id="works">
@@ -1190,7 +1190,7 @@ function setLang(l){
   document.querySelectorAll(".order-btn").forEach(a=>{const n=d[a.dataset.o]||""; a.href="mailto:magazinnikovaliza01@gmail.com?subject="+encodeURIComponent(d.orderSubj+": "+n);});
   document.querySelectorAll("[data-ph]").forEach(el=>{el.placeholder=d[el.dataset.ph]||"";});
   renderNews(l);
-  const poster=document.getElementById("threads-poster"); if(poster)poster.src="img/film-"+l+".jpg";
+  // The exhibition illustration is shared by all language versions.
   document.querySelectorAll('a[href^="https://niti-lyubvi-preview.mn8jsyjp9g.chatgpt.site/"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set("lang",l);a.href=u.toString();});
   document.querySelectorAll('a[data-i="watchFilm"]').forEach(a=>a.href="film/#"+l);
   document.querySelectorAll("[data-alt]").forEach(el=>{el.alt=d[el.dataset.alt]||"";});
